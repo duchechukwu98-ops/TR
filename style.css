@@ -1,0 +1,247 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+/* ........................ header.................. */
+header {
+  display: flex;
+  justify-content: space-between;
+  height: 15vh;
+  background-color: blanchedalmond;
+  position: sticky;
+  top: 0;
+  align-items: center;
+  padding: 0px 10px;
+}
+nav {
+  display: flex;
+  gap: 10px;
+}
+nav a {
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+}
+.icon {
+  font-size: 30px;
+  display: none;
+}
+/* ............... herosection ............... */
+#herosection {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background-position: center;
+  background-size: cover;
+  background-color: beige;
+  background-repeat: no-repeat;
+  background-image: url(image/IMG-20260603-WA0021.jpg);
+  color: black;
+}
+#herosection h1 {
+  font-size: 5vw;
+}
+#herosection p {
+  font-size: 3vw;
+}
+#herosection button {
+  border: none;
+  padding: 15px 40px;
+  background-color: lightblue;
+  font-weight: 800;
+  font-family: tahoma;
+  border-radius: 5px;
+}
+/* ................. About Us ........... */
+#About h1,
+#What h1,
+#Contact h1 {
+  text-align: center;
+  padding: 15px 0px;
+}
+.Aboutus {
+  display: flex;
+  gap: 50px;
+  padding: 20px 40px;
+}
+.Aboutus p {
+  font-size: 20px;
+  text-align: justify;
+}
+.Aboutus article {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+.Aboutus button {
+  width: 15%;
+  border: none;
+  border-radius: 10px;
+  padding: 5px;
+  background: linear-gradient(to left, orange, red);
+}
+/* ................ What We Are ..............  */
+#What {
+  background: linear-gradient(to left, orange, red);
+  height: 100vh;
+}
+#What figure {
+  border: 1px solid black;
+  height: 70vh;
+  width: 30%;
+}
+.course {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+.course p,
+.course b {
+  padding: 15px 10px;
+  text-align: justify;
+}
+/* ............contact............ */
+#Contact {
+  height: 100vh;
+}
+.information {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+.information div {
+  height: 70vh;
+  width: 30%;
+  border: 1px solid black;
+}
+.info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.info2 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+.form {
+  padding: 10px;
+}
+.form button {
+  border: none;
+  background: linear-gradient(to left, green, grey);
+  padding: 10px;
+  border-radius: 10px;
+}
+.info2 p i {
+  color: crimson;
+}
+/* .............. TESTIMONIES SECTION STYLING ............ */
+#testimonies-section {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+  padding: 50px 0px;
+  height: 100vh;
+  color: coral;
+}
+/* Heading */
+#testimonials h2 {
+  margin-bottom: 3opx;
+}
+/* Container holding all testimonies */
+.testimonial-container {
+  display: flex;
+  color: darkcyan;
+}
+/* Individual testimony */
+.testimonial-box {
+  flex: 1px;
+  padding: 20px;
+  /* Vertical partition */
+  border-right: 1px solid gray;
+}
+/* Remove last vertical line */
+.testimonial-box :last-child {
+  border-right: none;
+}
+/* Circular image */
+.testimonial-box img {
+  width: 150px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+/* Paragraph */
+.testimonial-box p {
+  margin-top: 15px;
+  line-height: 1.6;
+}
+/* .................... media query............... */
+@media only screen and (max-width: 700px) {
+  nav a {
+    display: none;
+  }
+  .icon {
+    display: block;
+  }
+  /* .............. who we are........... */
+  .Aboutus {
+    display: flex;
+    flex-direction: column;
+  }
+  #About img {
+    width: 100%;
+  }
+  #About button {
+    width: 25vh;
+  }
+  /* ................. what we are .............. */
+  .course {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  #What {
+    height: 250vh;
+  }
+  #What figure {
+    width: 70%;
+  }
+  /* ..................contact............. */
+  #Contact {
+    height: 200vh;
+  }
+  .information {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .information div {
+    width: 80%;
+  }
+  /* ..................testimonies............ */
+  #testimonies-section {
+    height: 250vh;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+  }
+  .testimonial-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .testimonial-box {
+    width: 300px;
+  }
+}
